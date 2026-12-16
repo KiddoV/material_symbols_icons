@@ -1,5 +1,25 @@
 # Changelog for Material Symbols Icons package
 
+## 4.2978.0
+
+* Update to version 2.978 of the material icons variable fonts 'released' 10/23/2026 with 4304 icons.
+* Added ffea7  # apps_plus, ffec7  # bullet_chart, ffebe  # car_seat_off,
+  ffeac  # chat_display, ffeab  # closed_caption_display,
+  ffeb8  # device_swoosh_star, ffed2  # display_add, ffeaa  # display_group,
+  ffea6  # document_share, ffe93  # document_share_stack,
+  ffec6  # domain_disabled_check, ffea5  # edit_line, ffea4  # filter_cancel,
+  ffea3  # filter_plus, ffea2  # function_search, ffed1  # globe_clock,
+  ffea1  # group_eye, ffed6  # high_quality_off, ffeca  # list_2,
+  ffe97  # looks_0, ffe9a  # looks_7, ffe99  # looks_8, ffe98  # looks_9,
+  ffea0  # markdown_convert, ffe9f  # markdown_document, ffeb2  # mobile_tap,
+  ffeb1  # people_size_decrease, ffeb0  # people_size_increase,
+  ffe9e  # person_eye, ffe9d  # sheets_column_swap, ffec1  # sim_card_lock,
+  ffed9  # single_arrow, ffeb6  # spatial_gallery, ffeb7  # speaker_3,
+  ffec9  # speech_to_text_2, ffe94  # speed_4_progress,
+  ffebd  # steering_wheel_cool, ffeb3  # target_check, ffed3  # terminal_add
+
+
+
 ## 4.2960.0
 
 * Update to version 2.960 of the material icons variable fonts 'released' 07/16/2026 with 4264 icons.

@@ -12,7 +12,7 @@
 // https://github.com/google/material-design-icons/raw/master/variablefont/MaterialSymbolsRounded%5BFILL%2CGRAD%2Copsz%2Cwght%5D.ttf, and
 // https://github.com/google/material-design-icons/raw/master/variablefont/MaterialSymbolsSharp%5BFILL%2CGRAD%2Copsz%2Cwght%5D.ttf
 // and added to this package.
-// This file was generated 2026-07-23 07:36:57.683325 by the dart file
+// This file was generated 2026-12-16 07:39:01.570781 by the dart file
 // `generator/update_package.dart`.
 //
 // Copyright 2024. All rights reserved.
@@ -3289,6 +3289,18 @@ class Symbols {
   static const IconData apps_outage_sharp =
       IconData(0xe7cc, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![apps_plus](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea7;%3C/text%3E%3C/svg%3E)  material symbols icon named "apps_plus" (outlined variation).
+  static const IconData apps_plus =
+      IconData(0xffea7, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![apps_plus_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea7;%3C/text%3E%3C/svg%3E)  material symbols icon named "apps_plus_rounded" (rounded variation).
+  static const IconData apps_plus_rounded =
+      IconData(0xffea7, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![apps_plus_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea7;%3C/text%3E%3C/svg%3E)  material symbols icon named "apps_plus_sharp" (sharp variation).
+  static const IconData apps_plus_sharp =
+      IconData(0xffea7, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![aq](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf55a;%3C/text%3E%3C/svg%3E)  material symbols icon named "aq" (outlined variation).
   static const IconData aq =
       IconData(0xf55a, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -3949,17 +3961,17 @@ class Symbols {
   static const IconData art_track_sharp =
       IconData(0xe060, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
-  ///  ![article](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xef87;%3C/text%3E%3C/svg%3E)  material symbols icon named "article" (outlined variation).
+  ///  ![article](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xef42;%3C/text%3E%3C/svg%3E)  material symbols icon named "article" (outlined variation).
   static const IconData article =
-      IconData(0xef87, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xef42, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
-  ///  ![article_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xef87;%3C/text%3E%3C/svg%3E)  material symbols icon named "article_rounded" (rounded variation).
+  ///  ![article_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xef42;%3C/text%3E%3C/svg%3E)  material symbols icon named "article_rounded" (rounded variation).
   static const IconData article_rounded =
-      IconData(0xef87, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xef42, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
-  ///  ![article_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xef87;%3C/text%3E%3C/svg%3E)  material symbols icon named "article_sharp" (sharp variation).
+  ///  ![article_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xef42;%3C/text%3E%3C/svg%3E)  material symbols icon named "article_sharp" (sharp variation).
   static const IconData article_sharp =
-      IconData(0xef87, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xef42, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
   ///  ![article_person](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf368;%3C/text%3E%3C/svg%3E)  material symbols icon named "article_person" (outlined variation).
   static const IconData article_person =
@@ -6361,17 +6373,17 @@ class Symbols {
   static const IconData bia_sharp =
       IconData(0xf6eb, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
-  ///  ![bid_landscape](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe678;%3C/text%3E%3C/svg%3E)  material symbols icon named "bid_landscape" (outlined variation).
+  ///  ![bid_landscape](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe667;%3C/text%3E%3C/svg%3E)  material symbols icon named "bid_landscape" (outlined variation).
   static const IconData bid_landscape =
-      IconData(0xe678, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+      IconData(0xe667, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
 
-  ///  ![bid_landscape_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe678;%3C/text%3E%3C/svg%3E)  material symbols icon named "bid_landscape_rounded" (rounded variation).
+  ///  ![bid_landscape_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe667;%3C/text%3E%3C/svg%3E)  material symbols icon named "bid_landscape_rounded" (rounded variation).
   static const IconData bid_landscape_rounded =
-      IconData(0xe678, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+      IconData(0xe667, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
 
-  ///  ![bid_landscape_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe678;%3C/text%3E%3C/svg%3E)  material symbols icon named "bid_landscape_sharp" (sharp variation).
+  ///  ![bid_landscape_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe667;%3C/text%3E%3C/svg%3E)  material symbols icon named "bid_landscape_sharp" (sharp variation).
   static const IconData bid_landscape_sharp =
-      IconData(0xe678, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+      IconData(0xe667, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![bid_landscape_disabled](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xef81;%3C/text%3E%3C/svg%3E)  material symbols icon named "bid_landscape_disabled" (outlined variation).
   static const IconData bid_landscape_disabled =
@@ -7825,6 +7837,18 @@ class Symbols {
   static const IconData build_circle_sharp =
       IconData(0xef48, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![bullet_chart](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffec7;%3C/text%3E%3C/svg%3E)  material symbols icon named "bullet_chart" (outlined variation).
+  static const IconData bullet_chart =
+      IconData(0xffec7, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![bullet_chart_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffec7;%3C/text%3E%3C/svg%3E)  material symbols icon named "bullet_chart_rounded" (rounded variation).
+  static const IconData bullet_chart_rounded =
+      IconData(0xffec7, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![bullet_chart_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffec7;%3C/text%3E%3C/svg%3E)  material symbols icon named "bullet_chart_sharp" (sharp variation).
+  static const IconData bullet_chart_sharp =
+      IconData(0xffec7, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![bungalow](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe591;%3C/text%3E%3C/svg%3E)  material symbols icon named "bungalow" (outlined variation).
   static const IconData bungalow =
       IconData(0xe591, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -8833,6 +8857,18 @@ class Symbols {
   static const IconData car_repair_sharp =
       IconData(0xea56, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![car_seat_off](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffebe;%3C/text%3E%3C/svg%3E)  material symbols icon named "car_seat_off" (outlined variation).
+  static const IconData car_seat_off =
+      IconData(0xffebe, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![car_seat_off_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffebe;%3C/text%3E%3C/svg%3E)  material symbols icon named "car_seat_off_rounded" (rounded variation).
+  static const IconData car_seat_off_rounded =
+      IconData(0xffebe, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![car_seat_off_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffebe;%3C/text%3E%3C/svg%3E)  material symbols icon named "car_seat_off_sharp" (sharp variation).
+  static const IconData car_seat_off_sharp =
+      IconData(0xffebe, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![car_tag](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf4e3;%3C/text%3E%3C/svg%3E)  material symbols icon named "car_tag" (outlined variation).
   static const IconData car_tag =
       IconData(0xf4e3, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -9408,6 +9444,18 @@ class Symbols {
   ///  ![chat_dashed_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xeeed;%3C/text%3E%3C/svg%3E)  material symbols icon named "chat_dashed_sharp" (sharp variation).
   static const IconData chat_dashed_sharp =
       IconData(0xeeed, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![chat_display](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeac;%3C/text%3E%3C/svg%3E)  material symbols icon named "chat_display" (outlined variation).
+  static const IconData chat_display =
+      IconData(0xffeac, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+
+  ///  ![chat_display_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeac;%3C/text%3E%3C/svg%3E)  material symbols icon named "chat_display_rounded" (rounded variation).
+  static const IconData chat_display_rounded =
+      IconData(0xffeac, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+
+  ///  ![chat_display_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeac;%3C/text%3E%3C/svg%3E)  material symbols icon named "chat_display_sharp" (sharp variation).
+  static const IconData chat_display_sharp =
+      IconData(0xffeac, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
   ///  ![chat_error](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf7ac;%3C/text%3E%3C/svg%3E)  material symbols icon named "chat_error" (outlined variation).
   static const IconData chat_error =
@@ -10368,6 +10416,18 @@ class Symbols {
   ///  ![closed_caption_disabled_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf1dc;%3C/text%3E%3C/svg%3E)  material symbols icon named "closed_caption_disabled_sharp" (sharp variation).
   static const IconData closed_caption_disabled_sharp =
       IconData(0xf1dc, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![closed_caption_display](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeab;%3C/text%3E%3C/svg%3E)  material symbols icon named "closed_caption_display" (outlined variation).
+  static const IconData closed_caption_display =
+      IconData(0xffeab, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![closed_caption_display_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeab;%3C/text%3E%3C/svg%3E)  material symbols icon named "closed_caption_display_rounded" (rounded variation).
+  static const IconData closed_caption_display_rounded =
+      IconData(0xffeab, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![closed_caption_display_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeab;%3C/text%3E%3C/svg%3E)  material symbols icon named "closed_caption_display_sharp" (sharp variation).
+  static const IconData closed_caption_display_sharp =
+      IconData(0xffeab, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![closed_caption_off](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe996;%3C/text%3E%3C/svg%3E)  material symbols icon named "closed_caption_off" (outlined variation).
   static const IconData closed_caption_off =
@@ -13321,6 +13381,18 @@ class Symbols {
   static const IconData device_reset_sharp =
       IconData(0xe8b3, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![device_swoosh_star](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb8;%3C/text%3E%3C/svg%3E)  material symbols icon named "device_swoosh_star" (outlined variation).
+  static const IconData device_swoosh_star =
+      IconData(0xffeb8, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![device_swoosh_star_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb8;%3C/text%3E%3C/svg%3E)  material symbols icon named "device_swoosh_star_rounded" (rounded variation).
+  static const IconData device_swoosh_star_rounded =
+      IconData(0xffeb8, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![device_swoosh_star_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb8;%3C/text%3E%3C/svg%3E)  material symbols icon named "device_swoosh_star_sharp" (sharp variation).
+  static const IconData device_swoosh_star_sharp =
+      IconData(0xffeb8, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![device_thermostat](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe1ff;%3C/text%3E%3C/svg%3E)  material symbols icon named "device_thermostat" (outlined variation).
   static const IconData device_thermostat =
       IconData(0xe1ff, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -13957,6 +14029,18 @@ class Symbols {
   static const IconData dishwasher_gen_sharp =
       IconData(0xe832, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![display_add](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed2;%3C/text%3E%3C/svg%3E)  material symbols icon named "display_add" (outlined variation).
+  static const IconData display_add =
+      IconData(0xffed2, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![display_add_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed2;%3C/text%3E%3C/svg%3E)  material symbols icon named "display_add_rounded" (rounded variation).
+  static const IconData display_add_rounded =
+      IconData(0xffed2, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![display_add_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed2;%3C/text%3E%3C/svg%3E)  material symbols icon named "display_add_sharp" (sharp variation).
+  static const IconData display_add_sharp =
+      IconData(0xffed2, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![display_external_input](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf7e7;%3C/text%3E%3C/svg%3E)  material symbols icon named "display_external_input" (outlined variation).
   static const IconData display_external_input =
       IconData(0xf7e7, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -13968,6 +14052,18 @@ class Symbols {
   ///  ![display_external_input_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf7e7;%3C/text%3E%3C/svg%3E)  material symbols icon named "display_external_input_sharp" (sharp variation).
   static const IconData display_external_input_sharp =
       IconData(0xf7e7, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![display_group](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeaa;%3C/text%3E%3C/svg%3E)  material symbols icon named "display_group" (outlined variation).
+  static const IconData display_group =
+      IconData(0xffeaa, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![display_group_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeaa;%3C/text%3E%3C/svg%3E)  material symbols icon named "display_group_rounded" (rounded variation).
+  static const IconData display_group_rounded =
+      IconData(0xffeaa, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![display_group_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeaa;%3C/text%3E%3C/svg%3E)  material symbols icon named "display_group_sharp" (sharp variation).
+  static const IconData display_group_sharp =
+      IconData(0xffeaa, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![display_settings](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xeb97;%3C/text%3E%3C/svg%3E)  material symbols icon named "display_settings" (outlined variation).
   static const IconData display_settings =
@@ -14293,6 +14389,30 @@ class Symbols {
   static const IconData document_search_sharp =
       IconData(0xf385, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![document_share](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea6;%3C/text%3E%3C/svg%3E)  material symbols icon named "document_share" (outlined variation).
+  static const IconData document_share =
+      IconData(0xffea6, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![document_share_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea6;%3C/text%3E%3C/svg%3E)  material symbols icon named "document_share_rounded" (rounded variation).
+  static const IconData document_share_rounded =
+      IconData(0xffea6, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![document_share_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea6;%3C/text%3E%3C/svg%3E)  material symbols icon named "document_share_sharp" (sharp variation).
+  static const IconData document_share_sharp =
+      IconData(0xffea6, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![document_share_stack](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe93;%3C/text%3E%3C/svg%3E)  material symbols icon named "document_share_stack" (outlined variation).
+  static const IconData document_share_stack =
+      IconData(0xffe93, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![document_share_stack_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe93;%3C/text%3E%3C/svg%3E)  material symbols icon named "document_share_stack_rounded" (rounded variation).
+  static const IconData document_share_stack_rounded =
+      IconData(0xffe93, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![document_share_stack_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe93;%3C/text%3E%3C/svg%3E)  material symbols icon named "document_share_stack_sharp" (sharp variation).
+  static const IconData document_share_stack_sharp =
+      IconData(0xffe93, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![domain](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe7ee;%3C/text%3E%3C/svg%3E)  material symbols icon named "domain" (outlined variation).
   static const IconData domain =
       IconData(0xe7ee, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -14328,6 +14448,18 @@ class Symbols {
   ///  ![domain_disabled_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe0ef;%3C/text%3E%3C/svg%3E)  material symbols icon named "domain_disabled_sharp" (sharp variation).
   static const IconData domain_disabled_sharp =
       IconData(0xe0ef, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![domain_disabled_check](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffec6;%3C/text%3E%3C/svg%3E)  material symbols icon named "domain_disabled_check" (outlined variation).
+  static const IconData domain_disabled_check =
+      IconData(0xffec6, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![domain_disabled_check_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffec6;%3C/text%3E%3C/svg%3E)  material symbols icon named "domain_disabled_check_rounded" (rounded variation).
+  static const IconData domain_disabled_check_rounded =
+      IconData(0xffec6, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![domain_disabled_check_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffec6;%3C/text%3E%3C/svg%3E)  material symbols icon named "domain_disabled_check_sharp" (sharp variation).
+  static const IconData domain_disabled_check_sharp =
+      IconData(0xffec6, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![domain_verification](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xef4c;%3C/text%3E%3C/svg%3E)  material symbols icon named "domain_verification" (outlined variation).
   static const IconData domain_verification =
@@ -14605,17 +14737,17 @@ class Symbols {
   static const IconData downloading_sharp =
       IconData(0xf001, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
-  ///  ![draft](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe674;%3C/text%3E%3C/svg%3E)  material symbols icon named "draft" (outlined variation).
+  ///  ![draft](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe66d;%3C/text%3E%3C/svg%3E)  material symbols icon named "draft" (outlined variation).
   static const IconData draft =
-      IconData(0xe674, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xe66d, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
-  ///  ![draft_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe674;%3C/text%3E%3C/svg%3E)  material symbols icon named "draft_rounded" (rounded variation).
+  ///  ![draft_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe66d;%3C/text%3E%3C/svg%3E)  material symbols icon named "draft_rounded" (rounded variation).
   static const IconData draft_rounded =
-      IconData(0xe674, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xe66d, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
-  ///  ![draft_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe674;%3C/text%3E%3C/svg%3E)  material symbols icon named "draft_sharp" (sharp variation).
+  ///  ![draft_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe66d;%3C/text%3E%3C/svg%3E)  material symbols icon named "draft_sharp" (sharp variation).
   static const IconData draft_sharp =
-      IconData(0xe674, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xe66d, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
   ///  ![draft_orders](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe7b3;%3C/text%3E%3C/svg%3E)  material symbols icon named "draft_orders" (outlined variation).
   static const IconData draft_orders =
@@ -14844,18 +14976,6 @@ class Symbols {
   ///  ![drive_folder_upload_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe9a3;%3C/text%3E%3C/svg%3E)  material symbols icon named "drive_folder_upload_sharp" (sharp variation).
   static const IconData drive_folder_upload_sharp =
       IconData(0xe9a3, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
-
-  ///  ![drive_fusiontable](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe678;%3C/text%3E%3C/svg%3E)  material symbols icon named "drive_fusiontable" (outlined variation).
-  static const IconData drive_fusiontable =
-      IconData(0xe678, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
-
-  ///  ![drive_fusiontable_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe678;%3C/text%3E%3C/svg%3E)  material symbols icon named "drive_fusiontable_rounded" (rounded variation).
-  static const IconData drive_fusiontable_rounded =
-      IconData(0xe678, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
-
-  ///  ![drive_fusiontable_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe678;%3C/text%3E%3C/svg%3E)  material symbols icon named "drive_fusiontable_sharp" (sharp variation).
-  static const IconData drive_fusiontable_sharp =
-      IconData(0xe678, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![drone](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf25a;%3C/text%3E%3C/svg%3E)  material symbols icon named "drone" (outlined variation).
   static const IconData drone =
@@ -15324,6 +15444,18 @@ class Symbols {
   ///  ![edit_document_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf88c;%3C/text%3E%3C/svg%3E)  material symbols icon named "edit_document_sharp" (sharp variation).
   static const IconData edit_document_sharp =
       IconData(0xf88c, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![edit_line](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea5;%3C/text%3E%3C/svg%3E)  material symbols icon named "edit_line" (outlined variation).
+  static const IconData edit_line =
+      IconData(0xffea5, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![edit_line_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea5;%3C/text%3E%3C/svg%3E)  material symbols icon named "edit_line_rounded" (rounded variation).
+  static const IconData edit_line_rounded =
+      IconData(0xffea5, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![edit_line_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea5;%3C/text%3E%3C/svg%3E)  material symbols icon named "edit_line_sharp" (sharp variation).
+  static const IconData edit_line_sharp =
+      IconData(0xffea5, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![edit_location](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe568;%3C/text%3E%3C/svg%3E)  material symbols icon named "edit_location" (outlined variation).
   static const IconData edit_location =
@@ -17785,6 +17917,18 @@ class Symbols {
   static const IconData filter_b_and_w_sharp =
       IconData(0xe3db, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![filter_cancel](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea4;%3C/text%3E%3C/svg%3E)  material symbols icon named "filter_cancel" (outlined variation).
+  static const IconData filter_cancel =
+      IconData(0xffea4, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![filter_cancel_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea4;%3C/text%3E%3C/svg%3E)  material symbols icon named "filter_cancel_rounded" (rounded variation).
+  static const IconData filter_cancel_rounded =
+      IconData(0xffea4, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![filter_cancel_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea4;%3C/text%3E%3C/svg%3E)  material symbols icon named "filter_cancel_sharp" (sharp variation).
+  static const IconData filter_cancel_sharp =
+      IconData(0xffea4, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![filter_center_focus](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe3dc;%3C/text%3E%3C/svg%3E)  material symbols icon named "filter_center_focus" (outlined variation).
   static const IconData filter_center_focus =
       IconData(0xe3dc, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -17880,6 +18024,18 @@ class Symbols {
   ///  ![filter_none_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe3e0;%3C/text%3E%3C/svg%3E)  material symbols icon named "filter_none_sharp" (sharp variation).
   static const IconData filter_none_sharp =
       IconData(0xe3e0, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![filter_plus](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea3;%3C/text%3E%3C/svg%3E)  material symbols icon named "filter_plus" (outlined variation).
+  static const IconData filter_plus =
+      IconData(0xffea3, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![filter_plus_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea3;%3C/text%3E%3C/svg%3E)  material symbols icon named "filter_plus_rounded" (rounded variation).
+  static const IconData filter_plus_rounded =
+      IconData(0xffea3, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![filter_plus_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea3;%3C/text%3E%3C/svg%3E)  material symbols icon named "filter_plus_sharp" (sharp variation).
+  static const IconData filter_plus_sharp =
+      IconData(0xffea3, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![filter_retrolux](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe3e1;%3C/text%3E%3C/svg%3E)  material symbols icon named "filter_retrolux" (outlined variation).
   static const IconData filter_retrolux =
@@ -20125,6 +20281,18 @@ class Symbols {
   static const IconData function_sharp =
       IconData(0xf866, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![function_search](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea2;%3C/text%3E%3C/svg%3E)  material symbols icon named "function_search" (outlined variation).
+  static const IconData function_search =
+      IconData(0xffea2, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![function_search_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea2;%3C/text%3E%3C/svg%3E)  material symbols icon named "function_search_rounded" (rounded variation).
+  static const IconData function_search_rounded =
+      IconData(0xffea2, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![function_search_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea2;%3C/text%3E%3C/svg%3E)  material symbols icon named "function_search_sharp" (sharp variation).
+  static const IconData function_search_sharp =
+      IconData(0xffea2, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![functions](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe24a;%3C/text%3E%3C/svg%3E)  material symbols icon named "functions" (outlined variation).
   static const IconData functions =
       IconData(0xe24a, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -20857,6 +21025,18 @@ class Symbols {
   static const IconData globe_book_sharp =
       IconData(0xf3c9, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![globe_clock](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed1;%3C/text%3E%3C/svg%3E)  material symbols icon named "globe_clock" (outlined variation).
+  static const IconData globe_clock =
+      IconData(0xffed1, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![globe_clock_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed1;%3C/text%3E%3C/svg%3E)  material symbols icon named "globe_clock_rounded" (rounded variation).
+  static const IconData globe_clock_rounded =
+      IconData(0xffed1, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![globe_clock_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed1;%3C/text%3E%3C/svg%3E)  material symbols icon named "globe_clock_sharp" (sharp variation).
+  static const IconData globe_clock_sharp =
+      IconData(0xffed1, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![globe_location_pin](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf35d;%3C/text%3E%3C/svg%3E)  material symbols icon named "globe_location_pin" (outlined variation).
   static const IconData globe_location_pin =
       IconData(0xf35d, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -21384,6 +21564,18 @@ class Symbols {
   ///  ![group_add_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe7f0;%3C/text%3E%3C/svg%3E)  material symbols icon named "group_add_sharp" (sharp variation).
   static const IconData group_add_sharp =
       IconData(0xe7f0, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![group_eye](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea1;%3C/text%3E%3C/svg%3E)  material symbols icon named "group_eye" (outlined variation).
+  static const IconData group_eye =
+      IconData(0xffea1, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![group_eye_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea1;%3C/text%3E%3C/svg%3E)  material symbols icon named "group_eye_rounded" (rounded variation).
+  static const IconData group_eye_rounded =
+      IconData(0xffea1, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![group_eye_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea1;%3C/text%3E%3C/svg%3E)  material symbols icon named "group_eye_sharp" (sharp variation).
+  static const IconData group_eye_sharp =
+      IconData(0xffea1, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![group_off](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe747;%3C/text%3E%3C/svg%3E)  material symbols icon named "group_off" (outlined variation).
   static const IconData group_off =
@@ -22428,6 +22620,18 @@ class Symbols {
   ///  ![high_quality_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe024;%3C/text%3E%3C/svg%3E)  material symbols icon named "high_quality_sharp" (sharp variation).
   static const IconData high_quality_sharp =
       IconData(0xe024, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![high_quality_off](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed6;%3C/text%3E%3C/svg%3E)  material symbols icon named "high_quality_off" (outlined variation).
+  static const IconData high_quality_off =
+      IconData(0xffed6, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![high_quality_off_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed6;%3C/text%3E%3C/svg%3E)  material symbols icon named "high_quality_off_rounded" (rounded variation).
+  static const IconData high_quality_off_rounded =
+      IconData(0xffed6, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![high_quality_off_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed6;%3C/text%3E%3C/svg%3E)  material symbols icon named "high_quality_off_sharp" (sharp variation).
+  static const IconData high_quality_off_sharp =
+      IconData(0xffed6, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![high_res](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf54b;%3C/text%3E%3C/svg%3E)  material symbols icon named "high_res" (outlined variation).
   static const IconData high_res =
@@ -23989,17 +24193,17 @@ class Symbols {
   static const IconData insert_comment_sharp =
       IconData(0xe24c, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
-  ///  ![insert_drive_file](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe674;%3C/text%3E%3C/svg%3E)  material symbols icon named "insert_drive_file" (outlined variation).
+  ///  ![insert_drive_file](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe66d;%3C/text%3E%3C/svg%3E)  material symbols icon named "insert_drive_file" (outlined variation).
   static const IconData insert_drive_file =
-      IconData(0xe674, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xe66d, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
-  ///  ![insert_drive_file_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe674;%3C/text%3E%3C/svg%3E)  material symbols icon named "insert_drive_file_rounded" (rounded variation).
+  ///  ![insert_drive_file_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe66d;%3C/text%3E%3C/svg%3E)  material symbols icon named "insert_drive_file_rounded" (rounded variation).
   static const IconData insert_drive_file_rounded =
-      IconData(0xe674, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xe66d, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
-  ///  ![insert_drive_file_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe674;%3C/text%3E%3C/svg%3E)  material symbols icon named "insert_drive_file_sharp" (sharp variation).
+  ///  ![insert_drive_file_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe66d;%3C/text%3E%3C/svg%3E)  material symbols icon named "insert_drive_file_sharp" (sharp variation).
   static const IconData insert_drive_file_sharp =
-      IconData(0xe674, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xe66d, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
   ///  ![insert_emoticon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xea22;%3C/text%3E%3C/svg%3E)  material symbols icon named "insert_emoticon" (outlined variation).
   static const IconData insert_emoticon =
@@ -26125,17 +26329,29 @@ class Symbols {
   static const IconData list_sharp =
       IconData(0xe896, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
-  ///  ![list_alt](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe677;%3C/text%3E%3C/svg%3E)  material symbols icon named "list_alt" (outlined variation).
+  ///  ![list_2](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeca;%3C/text%3E%3C/svg%3E)  material symbols icon named "list_2" (outlined variation).
+  static const IconData list_2 =
+      IconData(0xffeca, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![list_2_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeca;%3C/text%3E%3C/svg%3E)  material symbols icon named "list_2_rounded" (rounded variation).
+  static const IconData list_2_rounded =
+      IconData(0xffeca, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![list_2_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeca;%3C/text%3E%3C/svg%3E)  material symbols icon named "list_2_sharp" (sharp variation).
+  static const IconData list_2_sharp =
+      IconData(0xffeca, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![list_alt](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe0ee;%3C/text%3E%3C/svg%3E)  material symbols icon named "list_alt" (outlined variation).
   static const IconData list_alt =
-      IconData(0xe677, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xe0ee, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
-  ///  ![list_alt_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe677;%3C/text%3E%3C/svg%3E)  material symbols icon named "list_alt_rounded" (rounded variation).
+  ///  ![list_alt_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe0ee;%3C/text%3E%3C/svg%3E)  material symbols icon named "list_alt_rounded" (rounded variation).
   static const IconData list_alt_rounded =
-      IconData(0xe677, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xe0ee, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
-  ///  ![list_alt_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe677;%3C/text%3E%3C/svg%3E)  material symbols icon named "list_alt_sharp" (sharp variation).
+  ///  ![list_alt_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe0ee;%3C/text%3E%3C/svg%3E)  material symbols icon named "list_alt_sharp" (sharp variation).
   static const IconData list_alt_sharp =
-      IconData(0xe677, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xe0ee, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
   ///  ![list_alt_add](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf756;%3C/text%3E%3C/svg%3E)  material symbols icon named "list_alt_add" (outlined variation).
   static const IconData list_alt_add =
@@ -26869,6 +27085,18 @@ class Symbols {
   static const IconData looks_sharp =
       IconData(0xe3fc, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![looks_0](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe97;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_0" (outlined variation).
+  static const IconData looks_0 =
+      IconData(0xffe97, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![looks_0_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe97;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_0_rounded" (rounded variation).
+  static const IconData looks_0_rounded =
+      IconData(0xffe97, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![looks_0_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe97;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_0_sharp" (sharp variation).
+  static const IconData looks_0_sharp =
+      IconData(0xffe97, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![looks_3](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe3fb;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_3" (outlined variation).
   static const IconData looks_3 =
       IconData(0xe3fb, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -26916,6 +27144,42 @@ class Symbols {
   ///  ![looks_6_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe3ff;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_6_sharp" (sharp variation).
   static const IconData looks_6_sharp =
       IconData(0xe3ff, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![looks_7](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe9a;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_7" (outlined variation).
+  static const IconData looks_7 =
+      IconData(0xffe9a, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![looks_7_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe9a;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_7_rounded" (rounded variation).
+  static const IconData looks_7_rounded =
+      IconData(0xffe9a, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![looks_7_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe9a;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_7_sharp" (sharp variation).
+  static const IconData looks_7_sharp =
+      IconData(0xffe9a, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![looks_8](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe99;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_8" (outlined variation).
+  static const IconData looks_8 =
+      IconData(0xffe99, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![looks_8_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe99;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_8_rounded" (rounded variation).
+  static const IconData looks_8_rounded =
+      IconData(0xffe99, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![looks_8_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe99;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_8_sharp" (sharp variation).
+  static const IconData looks_8_sharp =
+      IconData(0xffe99, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![looks_9](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe98;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_9" (outlined variation).
+  static const IconData looks_9 =
+      IconData(0xffe98, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![looks_9_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe98;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_9_rounded" (rounded variation).
+  static const IconData looks_9_rounded =
+      IconData(0xffe98, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![looks_9_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe98;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_9_sharp" (sharp variation).
+  static const IconData looks_9_sharp =
+      IconData(0xffe98, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![looks_one](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe400;%3C/text%3E%3C/svg%3E)  material symbols icon named "looks_one" (outlined variation).
   static const IconData looks_one =
@@ -27565,6 +27829,18 @@ class Symbols {
   static const IconData markdown_sharp =
       IconData(0xf552, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![markdown_convert](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea0;%3C/text%3E%3C/svg%3E)  material symbols icon named "markdown_convert" (outlined variation).
+  static const IconData markdown_convert =
+      IconData(0xffea0, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![markdown_convert_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea0;%3C/text%3E%3C/svg%3E)  material symbols icon named "markdown_convert_rounded" (rounded variation).
+  static const IconData markdown_convert_rounded =
+      IconData(0xffea0, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![markdown_convert_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffea0;%3C/text%3E%3C/svg%3E)  material symbols icon named "markdown_convert_sharp" (sharp variation).
+  static const IconData markdown_convert_sharp =
+      IconData(0xffea0, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![markdown_copy](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf553;%3C/text%3E%3C/svg%3E)  material symbols icon named "markdown_copy" (outlined variation).
   static const IconData markdown_copy =
       IconData(0xf553, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -27576,6 +27852,18 @@ class Symbols {
   ///  ![markdown_copy_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf553;%3C/text%3E%3C/svg%3E)  material symbols icon named "markdown_copy_sharp" (sharp variation).
   static const IconData markdown_copy_sharp =
       IconData(0xf553, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![markdown_document](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe9f;%3C/text%3E%3C/svg%3E)  material symbols icon named "markdown_document" (outlined variation).
+  static const IconData markdown_document =
+      IconData(0xffe9f, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![markdown_document_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe9f;%3C/text%3E%3C/svg%3E)  material symbols icon named "markdown_document_rounded" (rounded variation).
+  static const IconData markdown_document_rounded =
+      IconData(0xffe9f, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![markdown_document_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe9f;%3C/text%3E%3C/svg%3E)  material symbols icon named "markdown_document_sharp" (sharp variation).
+  static const IconData markdown_document_sharp =
+      IconData(0xffe9f, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![markdown_paste](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf554;%3C/text%3E%3C/svg%3E)  material symbols icon named "markdown_paste" (outlined variation).
   static const IconData markdown_paste =
@@ -28909,6 +29197,18 @@ class Symbols {
   static const IconData mobile_speaker_sharp =
       IconData(0xf320, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![mobile_tap](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb2;%3C/text%3E%3C/svg%3E)  material symbols icon named "mobile_tap" (outlined variation).
+  static const IconData mobile_tap =
+      IconData(0xffeb2, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![mobile_tap_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb2;%3C/text%3E%3C/svg%3E)  material symbols icon named "mobile_tap_rounded" (rounded variation).
+  static const IconData mobile_tap_rounded =
+      IconData(0xffeb2, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![mobile_tap_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb2;%3C/text%3E%3C/svg%3E)  material symbols icon named "mobile_tap_sharp" (sharp variation).
+  static const IconData mobile_tap_sharp =
+      IconData(0xffeb2, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![mobile_text](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf2eb;%3C/text%3E%3C/svg%3E)  material symbols icon named "mobile_text" (outlined variation).
   static const IconData mobile_text =
       IconData(0xf2eb, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -29941,29 +30241,29 @@ class Symbols {
   static const IconData moved_location_sharp =
       IconData(0xe594, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
-  ///  ![movie](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe684;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie" (outlined variation).
+  ///  ![movie](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe404;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie" (outlined variation).
   static const IconData movie =
-      IconData(0xe684, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+      IconData(0xe404, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
 
-  ///  ![movie_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe684;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie_rounded" (rounded variation).
+  ///  ![movie_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe404;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie_rounded" (rounded variation).
   static const IconData movie_rounded =
-      IconData(0xe684, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+      IconData(0xe404, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
 
-  ///  ![movie_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe684;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie_sharp" (sharp variation).
+  ///  ![movie_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe404;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie_sharp" (sharp variation).
   static const IconData movie_sharp =
-      IconData(0xe684, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+      IconData(0xe404, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
-  ///  ![movie_creation](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe684;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie_creation" (outlined variation).
+  ///  ![movie_creation](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe404;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie_creation" (outlined variation).
   static const IconData movie_creation =
-      IconData(0xe684, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+      IconData(0xe404, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
 
-  ///  ![movie_creation_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe684;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie_creation_rounded" (rounded variation).
+  ///  ![movie_creation_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe404;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie_creation_rounded" (rounded variation).
   static const IconData movie_creation_rounded =
-      IconData(0xe684, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+      IconData(0xe404, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
 
-  ///  ![movie_creation_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe684;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie_creation_sharp" (sharp variation).
+  ///  ![movie_creation_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe404;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie_creation_sharp" (sharp variation).
   static const IconData movie_creation_sharp =
-      IconData(0xe684, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+      IconData(0xe404, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![movie_edit](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf840;%3C/text%3E%3C/svg%3E)  material symbols icon named "movie_edit" (outlined variation).
   static const IconData movie_edit =
@@ -31861,17 +32161,17 @@ class Symbols {
   static const IconData not_started_sharp =
       IconData(0xf0d1, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
-  ///  ![note](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe674;%3C/text%3E%3C/svg%3E)  material symbols icon named "note" (outlined variation).
+  ///  ![note](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe66d;%3C/text%3E%3C/svg%3E)  material symbols icon named "note" (outlined variation).
   static const IconData note =
-      IconData(0xe674, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xe66d, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
-  ///  ![note_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe674;%3C/text%3E%3C/svg%3E)  material symbols icon named "note_rounded" (rounded variation).
+  ///  ![note_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe66d;%3C/text%3E%3C/svg%3E)  material symbols icon named "note_rounded" (rounded variation).
   static const IconData note_rounded =
-      IconData(0xe674, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xe66d, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
-  ///  ![note_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe674;%3C/text%3E%3C/svg%3E)  material symbols icon named "note_sharp" (sharp variation).
+  ///  ![note_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe66d;%3C/text%3E%3C/svg%3E)  material symbols icon named "note_sharp" (sharp variation).
   static const IconData note_sharp =
-      IconData(0xe674, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+      IconData(0xe66d, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
   ///  ![note_add](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe89c;%3C/text%3E%3C/svg%3E)  material symbols icon named "note_add" (outlined variation).
   static const IconData note_add =
@@ -33541,6 +33841,30 @@ class Symbols {
   static const IconData people_outline_sharp =
       IconData(0xea21, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![people_size_decrease](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb1;%3C/text%3E%3C/svg%3E)  material symbols icon named "people_size_decrease" (outlined variation).
+  static const IconData people_size_decrease =
+      IconData(0xffeb1, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![people_size_decrease_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb1;%3C/text%3E%3C/svg%3E)  material symbols icon named "people_size_decrease_rounded" (rounded variation).
+  static const IconData people_size_decrease_rounded =
+      IconData(0xffeb1, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![people_size_decrease_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb1;%3C/text%3E%3C/svg%3E)  material symbols icon named "people_size_decrease_sharp" (sharp variation).
+  static const IconData people_size_decrease_sharp =
+      IconData(0xffeb1, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![people_size_increase](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb0;%3C/text%3E%3C/svg%3E)  material symbols icon named "people_size_increase" (outlined variation).
+  static const IconData people_size_increase =
+      IconData(0xffeb0, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![people_size_increase_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb0;%3C/text%3E%3C/svg%3E)  material symbols icon named "people_size_increase_rounded" (rounded variation).
+  static const IconData people_size_increase_rounded =
+      IconData(0xffeb0, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![people_size_increase_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb0;%3C/text%3E%3C/svg%3E)  material symbols icon named "people_size_increase_sharp" (sharp variation).
+  static const IconData people_size_increase_sharp =
+      IconData(0xffeb0, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![percent](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xeb58;%3C/text%3E%3C/svg%3E)  material symbols icon named "percent" (outlined variation).
   static const IconData percent =
       IconData(0xeb58, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -33852,6 +34176,18 @@ class Symbols {
   ///  ![person_edit_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf4fa;%3C/text%3E%3C/svg%3E)  material symbols icon named "person_edit_sharp" (sharp variation).
   static const IconData person_edit_sharp =
       IconData(0xf4fa, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![person_eye](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe9e;%3C/text%3E%3C/svg%3E)  material symbols icon named "person_eye" (outlined variation).
+  static const IconData person_eye =
+      IconData(0xffe9e, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![person_eye_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe9e;%3C/text%3E%3C/svg%3E)  material symbols icon named "person_eye_rounded" (rounded variation).
+  static const IconData person_eye_rounded =
+      IconData(0xffe9e, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![person_eye_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe9e;%3C/text%3E%3C/svg%3E)  material symbols icon named "person_eye_sharp" (sharp variation).
+  static const IconData person_eye_sharp =
+      IconData(0xffe9e, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![person_filled](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf0d3;%3C/text%3E%3C/svg%3E)  material symbols icon named "person_filled" (outlined variation).
   static const IconData person_filled =
@@ -40177,6 +40513,18 @@ class Symbols {
   static const IconData shaved_ice_sharp =
       IconData(0xf225, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![sheets_column_swap](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe9d;%3C/text%3E%3C/svg%3E)  material symbols icon named "sheets_column_swap" (outlined variation).
+  static const IconData sheets_column_swap =
+      IconData(0xffe9d, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![sheets_column_swap_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe9d;%3C/text%3E%3C/svg%3E)  material symbols icon named "sheets_column_swap_rounded" (rounded variation).
+  static const IconData sheets_column_swap_rounded =
+      IconData(0xffe9d, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![sheets_column_swap_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe9d;%3C/text%3E%3C/svg%3E)  material symbols icon named "sheets_column_swap_sharp" (sharp variation).
+  static const IconData sheets_column_swap_sharp =
+      IconData(0xffe9d, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![sheets_rtl](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf823;%3C/text%3E%3C/svg%3E)  material symbols icon named "sheets_rtl" (outlined variation).
   static const IconData sheets_rtl =
       IconData(0xf823, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -41101,6 +41449,18 @@ class Symbols {
   static const IconData sim_card_download_sharp =
       IconData(0xf068, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![sim_card_lock](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffec1;%3C/text%3E%3C/svg%3E)  material symbols icon named "sim_card_lock" (outlined variation).
+  static const IconData sim_card_lock =
+      IconData(0xffec1, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![sim_card_lock_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffec1;%3C/text%3E%3C/svg%3E)  material symbols icon named "sim_card_lock_rounded" (rounded variation).
+  static const IconData sim_card_lock_rounded =
+      IconData(0xffec1, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![sim_card_lock_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffec1;%3C/text%3E%3C/svg%3E)  material symbols icon named "sim_card_lock_sharp" (sharp variation).
+  static const IconData sim_card_lock_sharp =
+      IconData(0xffec1, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![simulation](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf3e1;%3C/text%3E%3C/svg%3E)  material symbols icon named "simulation" (outlined variation).
   static const IconData simulation =
       IconData(0xf3e1, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -41112,6 +41472,18 @@ class Symbols {
   ///  ![simulation_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf3e1;%3C/text%3E%3C/svg%3E)  material symbols icon named "simulation_sharp" (sharp variation).
   static const IconData simulation_sharp =
       IconData(0xf3e1, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![single_arrow](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed9;%3C/text%3E%3C/svg%3E)  material symbols icon named "single_arrow" (outlined variation).
+  static const IconData single_arrow =
+      IconData(0xffed9, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+
+  ///  ![single_arrow_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed9;%3C/text%3E%3C/svg%3E)  material symbols icon named "single_arrow_rounded" (rounded variation).
+  static const IconData single_arrow_rounded =
+      IconData(0xffed9, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons', matchTextDirection: true);
+
+  ///  ![single_arrow_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed9;%3C/text%3E%3C/svg%3E)  material symbols icon named "single_arrow_sharp" (sharp variation).
+  static const IconData single_arrow_sharp =
+      IconData(0xffed9, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons', matchTextDirection: true);
 
   ///  ![single_bed](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xea48;%3C/text%3E%3C/svg%3E)  material symbols icon named "single_bed" (outlined variation).
   static const IconData single_bed =
@@ -41989,6 +42361,18 @@ class Symbols {
   static const IconData spatial_audio_off_sharp =
       IconData(0xebe8, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![spatial_gallery](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb6;%3C/text%3E%3C/svg%3E)  material symbols icon named "spatial_gallery" (outlined variation).
+  static const IconData spatial_gallery =
+      IconData(0xffeb6, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![spatial_gallery_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb6;%3C/text%3E%3C/svg%3E)  material symbols icon named "spatial_gallery_rounded" (rounded variation).
+  static const IconData spatial_gallery_rounded =
+      IconData(0xffeb6, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![spatial_gallery_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb6;%3C/text%3E%3C/svg%3E)  material symbols icon named "spatial_gallery_sharp" (sharp variation).
+  static const IconData spatial_gallery_sharp =
+      IconData(0xffeb6, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![spatial_speaker](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf4cf;%3C/text%3E%3C/svg%3E)  material symbols icon named "spatial_speaker" (outlined variation).
   static const IconData spatial_speaker =
       IconData(0xf4cf, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -42036,6 +42420,18 @@ class Symbols {
   ///  ![speaker_2_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xfff71;%3C/text%3E%3C/svg%3E)  material symbols icon named "speaker_2_sharp" (sharp variation).
   static const IconData speaker_2_sharp =
       IconData(0xfff71, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![speaker_3](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb7;%3C/text%3E%3C/svg%3E)  material symbols icon named "speaker_3" (outlined variation).
+  static const IconData speaker_3 =
+      IconData(0xffeb7, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![speaker_3_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb7;%3C/text%3E%3C/svg%3E)  material symbols icon named "speaker_3_rounded" (rounded variation).
+  static const IconData speaker_3_rounded =
+      IconData(0xffeb7, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![speaker_3_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb7;%3C/text%3E%3C/svg%3E)  material symbols icon named "speaker_3_sharp" (sharp variation).
+  static const IconData speaker_3_sharp =
+      IconData(0xffeb7, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![speaker_group](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe32e;%3C/text%3E%3C/svg%3E)  material symbols icon named "speaker_group" (outlined variation).
   static const IconData speaker_group =
@@ -42120,6 +42516,18 @@ class Symbols {
   ///  ![speech_to_text_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf8a7;%3C/text%3E%3C/svg%3E)  material symbols icon named "speech_to_text_sharp" (sharp variation).
   static const IconData speech_to_text_sharp =
       IconData(0xf8a7, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![speech_to_text_2](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffec9;%3C/text%3E%3C/svg%3E)  material symbols icon named "speech_to_text_2" (outlined variation).
+  static const IconData speech_to_text_2 =
+      IconData(0xffec9, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![speech_to_text_2_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffec9;%3C/text%3E%3C/svg%3E)  material symbols icon named "speech_to_text_2_rounded" (rounded variation).
+  static const IconData speech_to_text_2_rounded =
+      IconData(0xffec9, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![speech_to_text_2_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffec9;%3C/text%3E%3C/svg%3E)  material symbols icon named "speech_to_text_2_sharp" (sharp variation).
+  static const IconData speech_to_text_2_sharp =
+      IconData(0xffec9, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![speed](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe9e4;%3C/text%3E%3C/svg%3E)  material symbols icon named "speed" (outlined variation).
   static const IconData speed =
@@ -42336,6 +42744,18 @@ class Symbols {
   ///  ![speed_4_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xfff36;%3C/text%3E%3C/svg%3E)  material symbols icon named "speed_4_sharp" (sharp variation).
   static const IconData speed_4_sharp =
       IconData(0xfff36, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![speed_4_progress](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe94;%3C/text%3E%3C/svg%3E)  material symbols icon named "speed_4_progress" (outlined variation).
+  static const IconData speed_4_progress =
+      IconData(0xffe94, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![speed_4_progress_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe94;%3C/text%3E%3C/svg%3E)  material symbols icon named "speed_4_progress_rounded" (rounded variation).
+  static const IconData speed_4_progress_rounded =
+      IconData(0xffe94, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![speed_4_progress_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffe94;%3C/text%3E%3C/svg%3E)  material symbols icon named "speed_4_progress_sharp" (sharp variation).
+  static const IconData speed_4_progress_sharp =
+      IconData(0xffe94, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![speed_camera](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf470;%3C/text%3E%3C/svg%3E)  material symbols icon named "speed_camera" (outlined variation).
   static const IconData speed_camera =
@@ -43368,6 +43788,18 @@ class Symbols {
   ///  ![stay_primary_portrait_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf2d3;%3C/text%3E%3C/svg%3E)  material symbols icon named "stay_primary_portrait_sharp" (sharp variation).
   static const IconData stay_primary_portrait_sharp =
       IconData(0xf2d3, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![steering_wheel_cool](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffebd;%3C/text%3E%3C/svg%3E)  material symbols icon named "steering_wheel_cool" (outlined variation).
+  static const IconData steering_wheel_cool =
+      IconData(0xffebd, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![steering_wheel_cool_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffebd;%3C/text%3E%3C/svg%3E)  material symbols icon named "steering_wheel_cool_rounded" (rounded variation).
+  static const IconData steering_wheel_cool_rounded =
+      IconData(0xffebd, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![steering_wheel_cool_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffebd;%3C/text%3E%3C/svg%3E)  material symbols icon named "steering_wheel_cool_sharp" (sharp variation).
+  static const IconData steering_wheel_cool_sharp =
+      IconData(0xffebd, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![steering_wheel_heat](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf32b;%3C/text%3E%3C/svg%3E)  material symbols icon named "steering_wheel_heat" (outlined variation).
   static const IconData steering_wheel_heat =
@@ -45325,6 +45757,18 @@ class Symbols {
   static const IconData target_sharp =
       IconData(0xe719, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
+  ///  ![target_check](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb3;%3C/text%3E%3C/svg%3E)  material symbols icon named "target_check" (outlined variation).
+  static const IconData target_check =
+      IconData(0xffeb3, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![target_check_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb3;%3C/text%3E%3C/svg%3E)  material symbols icon named "target_check_rounded" (rounded variation).
+  static const IconData target_check_rounded =
+      IconData(0xffeb3, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![target_check_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffeb3;%3C/text%3E%3C/svg%3E)  material symbols icon named "target_check_sharp" (sharp variation).
+  static const IconData target_check_sharp =
+      IconData(0xffeb3, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
   ///  ![task](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xf075;%3C/text%3E%3C/svg%3E)  material symbols icon named "task" (outlined variation).
   static const IconData task =
       IconData(0xf075, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
@@ -45480,6 +45924,18 @@ class Symbols {
   ///  ![terminal_2_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xfff8e;%3C/text%3E%3C/svg%3E)  material symbols icon named "terminal_2_sharp" (sharp variation).
   static const IconData terminal_2_sharp =
       IconData(0xfff8e, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+
+  ///  ![terminal_add](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed3;%3C/text%3E%3C/svg%3E)  material symbols icon named "terminal_add" (outlined variation).
+  static const IconData terminal_add =
+      IconData(0xffed3, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+
+  ///  ![terminal_add_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed3;%3C/text%3E%3C/svg%3E)  material symbols icon named "terminal_add_rounded" (rounded variation).
+  static const IconData terminal_add_rounded =
+      IconData(0xffed3, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+
+  ///  ![terminal_add_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xffed3;%3C/text%3E%3C/svg%3E)  material symbols icon named "terminal_add_sharp" (sharp variation).
+  static const IconData terminal_add_sharp =
+      IconData(0xffed3, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![terrain](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe564;%3C/text%3E%3C/svg%3E)  material symbols icon named "terrain" (outlined variation).
   static const IconData terrain =
@@ -50257,17 +50713,17 @@ class Symbols {
   static const IconData weather_snowy_sharp =
       IconData(0xe2cd, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
-  ///  ![web](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe681;%3C/text%3E%3C/svg%3E)  material symbols icon named "web" (outlined variation).
+  ///  ![web](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe66a;%3C/text%3E%3C/svg%3E)  material symbols icon named "web" (outlined variation).
   static const IconData web =
-      IconData(0xe681, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
+      IconData(0xe66a, fontFamily: 'MaterialSymbolsOutlined', fontPackage: 'material_symbols_icons');
 
-  ///  ![web_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe681;%3C/text%3E%3C/svg%3E)  material symbols icon named "web_rounded" (rounded variation).
+  ///  ![web_rounded](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Rounded';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe66a;%3C/text%3E%3C/svg%3E)  material symbols icon named "web_rounded" (rounded variation).
   static const IconData web_rounded =
-      IconData(0xe681, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
+      IconData(0xe66a, fontFamily: 'MaterialSymbolsRounded', fontPackage: 'material_symbols_icons');
 
-  ///  ![web_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe681;%3C/text%3E%3C/svg%3E)  material symbols icon named "web_sharp" (sharp variation).
+  ///  ![web_sharp](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Sharp';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe66a;%3C/text%3E%3C/svg%3E)  material symbols icon named "web_sharp" (sharp variation).
   static const IconData web_sharp =
-      IconData(0xe681, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
+      IconData(0xe66a, fontFamily: 'MaterialSymbolsSharp', fontPackage: 'material_symbols_icons');
 
   ///  ![web_asset](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%3E%3Cdefs%3E%3Cstyle%20type='text/css'%3Etext{font-family:'Material%20Symbols%20Outlined';font-size:32px;text-anchor:middle;dominant-baseline:text-bottom;fill:grey;}%3C/style%3E%3C/defs%3E%3Ctext%20x='50%'%20y='100%'%3E&%23xe069;%3C/text%3E%3C/svg%3E)  material symbols icon named "web_asset" (outlined variation).
   static const IconData web_asset =

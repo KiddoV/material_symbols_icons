@@ -260,6 +260,7 @@ f84a  # approval_delegation
 f2c5  # approval_delegation_off
 e5c3  # apps
 e7cc  # apps_outage
+ffea7  # apps_plus
 f55a  # aq
 f55b  # aq_indoor
 ef7c  # ar_on_you
@@ -315,7 +316,7 @@ f393  # arrows_output
 f72c  # arrows_outward
 eee3  # arrows_up_down_circle
 e060  # art_track
-ef87  # article
+ef42  # article
 f368  # article_person
 f587  # article_shortcut
 e01a  # artist
@@ -516,7 +517,7 @@ e52d  # beenhere
 f285  # beer_meal
 f1f4  # bento
 f6eb  # bia
-e678  # bid_landscape
+e667  # bid_landscape
 ef81  # bid_landscape_disabled
 e669  # bigtop_updates
 f47b  # bike_dock
@@ -638,6 +639,7 @@ ef2a  # bucket_check
 e868  # bug_report
 f8cd  # build
 ef48  # build_circle
+ffec7  # bullet_chart
 e591  # bungalow
 e43c  # burst_mode
 e98f  # bus_alert
@@ -722,6 +724,7 @@ f336  # car_lock
 f335  # car_mirror_heat
 ea55  # car_rental
 ea56  # car_repair
+ffebe  # car_seat_off
 f4e3  # car_tag
 e8f6  # card_giftcard
 e8f7  # card_membership
@@ -770,6 +773,7 @@ e0cb  # chat_bubble
 fffbb  # chat_bubble_off
 e0cb  # chat_bubble_outline
 eeed  # chat_dashed
+ffeac  # chat_display
 f7ac  # chat_error
 f52b  # chat_info
 f6bd  # chat_paste_go
@@ -850,6 +854,7 @@ f508  # close_small
 e996  # closed_caption
 f4ae  # closed_caption_add
 f1dc  # closed_caption_disabled
+ffeab  # closed_caption_display
 e996  # closed_caption_off
 f15c  # cloud
 f3cc  # cloud_alert
@@ -1096,6 +1101,7 @@ e874  # developer_mode_tv
 f2f5  # device_band
 e335  # device_hub
 e8b3  # device_reset
+ffeb8  # device_swoosh_star
 e1ff  # device_thermostat
 f2e1  # device_unknown
 e326  # devices
@@ -1149,7 +1155,9 @@ e610  # disc_full
 e018  # discover_tune
 e9a0  # dishwasher
 e832  # dishwasher_gen
+ffed2  # display_add
 f7e7  # display_external_input
+ffeaa  # display_group
 eb97  # display_settings
 f6ea  # distance
 f8d7  # diversity_1
@@ -1177,9 +1185,12 @@ f0c2  # docs_add_on
 f0c3  # docs_apps_script
 e5fa  # document_scanner
 f385  # document_search
+ffea6  # document_share
+ffe93  # document_share_stack
 e7ee  # domain
 eb62  # domain_add
 e0ef  # domain_disabled
+ffec6  # domain_disabled_check
 ef4c  # domain_verification
 f7b0  # domain_verification_off
 f5e4  # domino_mask
@@ -1203,7 +1214,7 @@ f523  # download_2
 f091  # download_done
 f000  # download_for_offline
 f001  # downloading
-e674  # draft
+e66d  # draft
 e7b3  # draft_orders
 e151  # drafts
 f71f  # drag_click
@@ -1223,7 +1234,6 @@ e9a1  # drive_file_move_rtl
 e676  # drive_file_rename
 e9a2  # drive_file_rename_outline
 e9a3  # drive_folder_upload
-e678  # drive_fusiontable
 f25a  # drone
 f259  # drone_2
 e9a4  # dropdown
@@ -1263,6 +1273,7 @@ e578  # edit_attributes
 f42d  # edit_audio
 e742  # edit_calendar
 f88c  # edit_document
+ffea5  # edit_line
 e568  # edit_location
 e1c5  # edit_location_alt
 e745  # edit_note
@@ -1468,6 +1479,7 @@ ef4f  # filter_alt
 eb32  # filter_alt_off
 f3d1  # filter_arrow_right
 e3db  # filter_b_and_w
+ffea4  # filter_cancel
 e3dc  # filter_center_focus
 e3dd  # filter_drama
 e3de  # filter_frames
@@ -1476,6 +1488,7 @@ e152  # filter_list
 e94e  # filter_list_alt
 eb57  # filter_list_off
 e3e0  # filter_none
+ffea3  # filter_plus
 e3e1  # filter_retrolux
 e3e2  # filter_tilt_shift
 e3e3  # filter_vintage
@@ -1663,6 +1676,7 @@ e5d0  # fullscreen
 e5d1  # fullscreen_exit
 f45a  # fullscreen_portrait
 f866  # function
+ffea2  # function_search
 e24a  # functions
 f477  # funicular
 f010  # g_mobiledata
@@ -1724,6 +1738,7 @@ fffb7  # globe_2_cancel
 fffb6  # globe_2_question
 f799  # globe_asia
 f3c9  # globe_book
+ffed1  # globe_clock
 f35d  # globe_location_pin
 f798  # globe_uk
 e4a0  # glucose
@@ -1768,6 +1783,7 @@ e9b0  # grid_view
 ef97  # grocery
 ea21  # group
 e7f0  # group_add
+ffea1  # group_eye
 e747  # group_off
 e7ad  # group_remove
 f3ce  # group_search
@@ -1855,6 +1871,7 @@ f023  # hide_source
 f29a  # high_chair
 f79c  # high_density
 e024  # high_quality
+ffed6  # high_quality_off
 f54b  # high_res
 e25f  # highlight
 ef52  # highlight_alt
@@ -1985,7 +2002,7 @@ f0cc  # insert_chart
 f0cc  # insert_chart_filled
 f0cc  # insert_chart_outlined
 e24c  # insert_comment
-e674  # insert_drive_file
+e66d  # insert_drive_file
 ea22  # insert_emoticon
 e878  # insert_invitation
 e250  # insert_link
@@ -2163,7 +2180,8 @@ f535  # linked_services
 eeb2  # lips
 ea60  # liquor
 e896  # list
-e677  # list_alt
+ffeca  # list_2
+e0ee  # list_alt
 f756  # list_alt_add
 f3de  # list_alt_check
 fff33  # list_arrow
@@ -2225,10 +2243,14 @@ ea77  # login
 ead6  # logo_dev
 e9ba  # logout
 e3fc  # looks
+ffe97  # looks_0
 e3fb  # looks_3
 e3fd  # looks_4
 e3fe  # looks_5
 e3ff  # looks_6
+ffe9a  # looks_7
+ffe99  # looks_8
+ffe98  # looks_9
 e400  # looks_one
 e401  # looks_two
 e863  # loop
@@ -2283,7 +2305,9 @@ f18c  # mark_email_read
 f18a  # mark_email_unread
 eb9d  # mark_unread_chat_alt
 f552  # markdown
+ffea0  # markdown_convert
 f553  # markdown_copy
+ffe9f  # markdown_document
 f554  # markdown_paste
 e159  # markunread
 e89b  # markunread_mailbox
@@ -2395,6 +2419,7 @@ f2e8  # mobile_sound
 f318  # mobile_sound_2
 f7aa  # mobile_sound_off
 f320  # mobile_speaker
+ffeb2  # mobile_tap
 f2eb  # mobile_text
 f2e6  # mobile_text_2
 f2a9  # mobile_theft
@@ -2481,8 +2506,8 @@ f711  # move_selection_up
 e168  # move_to_inbox
 eb64  # move_up
 e594  # moved_location
-e684  # movie
-e684  # movie_creation
+e404  # movie
+e404  # movie_creation
 f840  # movie_edit
 fff7d  # movie_edit_off
 e43a  # movie_filter
@@ -2641,7 +2666,7 @@ f54a  # not_accessible_forward
 f08c  # not_interested
 e575  # not_listed_location
 f0d1  # not_started
-e674  # note
+e66d  # note
 e89c  # note_add
 f040  # note_alt
 f562  # note_stack
@@ -2781,6 +2806,8 @@ eb50  # pentagon
 ea21  # people
 ea21  # people_alt
 ea21  # people_outline
+ffeb1  # people_size_decrease
+ffeb0  # people_size_increase
 eb58  # percent
 f244  # percent_discount
 e51a  # performance_max
@@ -2807,6 +2834,7 @@ f566  # person_cancel
 f7fe  # person_celebrate
 f565  # person_check
 f4fa  # person_edit
+ffe9e  # person_eye
 f0d3  # person_filled
 f290  # person_heart
 e510  # person_off
@@ -3334,6 +3362,7 @@ f6cb  # share_off
 f8a4  # share_reviews
 f613  # share_windows
 f225  # shaved_ice
+ffe9d  # sheets_column_swap
 f823  # sheets_rtl
 f703  # shelf_auto_hide
 f702  # shelf_position
@@ -3411,7 +3440,9 @@ eb91  # signpost
 e32b  # sim_card
 f057  # sim_card_alert
 f068  # sim_card_download
+ffec1  # sim_card_lock
 f3e1  # simulation
+ffed9  # single_arrow
 ea48  # single_bed
 f069  # sip
 f3a7  # siren
@@ -3485,10 +3516,12 @@ e66b  # space_dashboard
 fff8c  # space_dashboard_2
 ebeb  # spatial_audio
 ebe8  # spatial_audio_off
+ffeb6  # spatial_gallery
 f4cf  # spatial_speaker
 ebea  # spatial_tracking
 e32d  # speaker
 fff71  # speaker_2
+ffeb7  # speaker_3
 e32e  # speaker_group
 e8cd  # speaker_notes
 e92a  # speaker_notes_off
@@ -3496,6 +3529,7 @@ e0d2  # speaker_phone
 f74a  # special_character
 f872  # specific_gravity
 f8a7  # speech_to_text
+ffec9  # speech_to_text_2
 e9e4  # speed
 f4d4  # speed_0_25
 f498  # speed_0_2x
@@ -3514,6 +3548,7 @@ fff38  # speed_2
 f4eb  # speed_2x
 fff37  # speed_3
 fff36  # speed_4
+ffe94  # speed_4_progress
 f470  # speed_camera
 e8ce  # spellcheck
 f3bf  # split_scene
@@ -3600,6 +3635,7 @@ ed3e  # stay_current_landscape
 e7ba  # stay_current_portrait
 ed3e  # stay_primary_landscape
 f2d3  # stay_primary_portrait
+ffebd  # steering_wheel_cool
 f32b  # steering_wheel_heat
 f6fe  # step
 f701  # step_into
@@ -3763,6 +3799,7 @@ f8c8  # tamper_detection_on
 f2cc  # tap_and_play
 f1e9  # tapas
 e719  # target
+ffeb3  # target_check
 f075  # task
 e2e6  # task_alt
 ef33  # tatami_seat
@@ -3776,6 +3813,7 @@ eaaf  # temple_hindu
 f0e3  # tenancy
 eb8e  # terminal
 fff8e  # terminal_2
+ffed3  # terminal_add
 e564  # terrain
 e728  # text_ad
 fff92  # text_ad_off
@@ -4174,7 +4212,7 @@ e63d  # wc
 f67f  # weather_hail
 f60b  # weather_mix
 e2cd  # weather_snowy
-e681  # web
+e66a  # web
 e069  # web_asset
 ef47  # web_asset_off
 e595  # web_stories
